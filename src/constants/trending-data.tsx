@@ -12,134 +12,29 @@ export interface Trending {
   backdrop?: string;
 }
 
+/**
+ * Static fallback catalogue for the /popular page (used only if the live TMDB
+ * fetch fails) and the home "Films & séries" section.
+ *
+ * NOTE: These entries are deliberately GENERIC content categories — no
+ * specific copyrighted film/series titles, no self-hosted poster artwork, and
+ * no third-party broadcaster/channel logos. The previous version referenced
+ * copyrighted posters (Blade Runner 2049, Peaky Blinders, Better Call Saul,
+ * Arcane, …) and broadcaster logos (beIN Sports, BBC, HBO Max, Disney+, …) that
+ * were removed for copyright/trademark compliance. Do not reintroduce specific
+ * titles or brand logos here without documented licensing.
+ */
 export const trendingNow: Trending[] = [
-  {
-    title: "Game of Thrones",
-    quality: "4K",
-    genre: "Fantasy",
-    rating: "9.2",
-    type: "series",
-    image: "/images-/movies/10.webp",
-    backdrop: "/images-/movies/10.webp",
-  },
-  {
-    title: "Vikings",
-    quality: "4K",
-    genre: "Action",
-    rating: "8.5",
-    type: "series",
-    image: "/images-/movies/11.webp",
-    backdrop: "/images-/movies/11.webp",
-  },
-  {
-    title: "The Walking Dead",
-    quality: "4K",
-    genre: "Horror",
-    rating: "8.2",
-    type: "series",
-    image: "/images-/movies/14.webp",
-    backdrop: "/images-/movies/14.webp",
-  },
-  {
-    title: "Dune: Part Two",
-    quality: "8K",
-    genre: "Sci-Fi",
-    rating: "9.0",
-    type: "movies",
-    image: "/images-/movies/15.webp",
-    backdrop: "/images-/movies/15.webp",
-  },
-  {
-    title: "Oppenheimer",
-    quality: "4K",
-    genre: "Drama",
-    rating: "8.9",
-    type: "movies",
-    image: "/images-/movies/16.webp",
-    backdrop: "/images-/movies/16.webp",
-  },
-  {
-    title: "Succession",
-    quality: "4K",
-    genre: "Drama",
-    rating: "8.9",
-    type: "series",
-    image: "/images-/movies/4-4.webp",
-    backdrop: "/images-/movies/4-4.webp",
-  },
-  {
-    title: "John Wick: Chapter 4",
-    quality: "4K",
-    genre: "Action",
-    rating: "8.8",
-    type: "movies",
-    image: "/images-/movies/4.webp",
-    backdrop: "/images-/movies/4.webp",
-  },
-  {
-    title: "The Last of Us",
-    quality: "4K",
-    genre: "Drama",
-    rating: "8.8",
-    type: "series",
-    image: "/images-/movies/9.webp",
-    backdrop: "/images-/movies/9.webp",
-  },
-  {
-    title: "Stranger Things",
-    quality: "4K",
-    genre: "Sci-Fi",
-    rating: "8.7",
-    type: "series",
-    image: "/images-/movies/6.webp",
-    backdrop: "/images-/movies/6.webp",
-  },
-  {
-    title: "Sky Sports 1",
-    quality: "4K",
-    genre: "Sport",
-    rating: "Live",
-    type: "lives",
-    image: "/images-/sa.webp",
-  },
-  {
-    title: "BBC News",
-    quality: "HD",
-    genre: "Actualités",
-    rating: "Live",
-    type: "lives",
-    image: "/images-/bbc.webp",
-  },
-  {
-    title: "HBO Max",
-    quality: "4K",
-    genre: "Films",
-    rating: "Live",
-    type: "lives",
-    image: "/images-/hbomax.webp",
-  },
-  {
-    title: "Disney+",
-    quality: "4K",
-    genre: "Famille",
-    rating: "Live",
-    type: "lives",
-    image: "/images-/disney.webp",
-  },
-  {
-    title: "BeIN Sports",
-    quality: "4K",
-    genre: "Sport",
-    rating: "Live",
-    type: "lives",
-    image: "/images-/bein-sport.webp",
-  },
-  {
-    title: "100 NL TV",
-    quality: "HD",
-    genre: "Musique",
-    rating: "Live",
-    type: "lives",
-    image: "/images-/nl.webp",
-  },
+  { title: "Action & aventure", quality: "4K", genre: "Films", rating: "4K", type: "movies", image: "" },
+  { title: "Drames primés", quality: "4K", genre: "Films", rating: "4K", type: "movies", image: "" },
+  { title: "Comédies", quality: "HD", genre: "Films", rating: "HD", type: "movies", image: "" },
+  { title: "Science-fiction & fantastique", quality: "4K", genre: "Séries", rating: "4K", type: "series", image: "" },
+  { title: "Séries policières", quality: "4K", genre: "Séries", rating: "4K", type: "series", image: "" },
+  { title: "Séries à binge-watcher", quality: "HD", genre: "Séries", rating: "HD", type: "series", image: "" },
+  { title: "Sport en direct", quality: "LIVE", genre: "Sport", rating: "Live", type: "lives", image: "" },
+  { title: "Actualités en continu", quality: "HD", genre: "Actualités", rating: "Live", type: "lives", image: "" },
+  { title: "Chaînes jeunesse", quality: "HD", genre: "Famille", rating: "Live", type: "lives", image: "" },
+  { title: "Chaînes musicales", quality: "HD", genre: "Musique", rating: "Live", type: "lives", image: "" },
+  { title: "Documentaires", quality: "4K", genre: "Découverte", rating: "Live", type: "lives", image: "" },
+  { title: "Chaînes internationales", quality: "HD", genre: "International", rating: "Live", type: "lives", image: "" },
 ];

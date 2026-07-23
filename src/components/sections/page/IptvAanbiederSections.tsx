@@ -36,7 +36,7 @@ const criteria = [
   {
     icon: Zap,
     title: "Qualité 4K sans coupure",
-    desc: "Un fournisseur IPTV premium délivre de vrais flux 4K UHD à débit adaptatif. Aucune baisse de qualité en cas d’affluence — même pendant les finales de Ligue des Champions ou les courses de Formule 1.",
+    desc: "Un fournisseur IPTV premium délivre de vrais flux 4K UHD à débit adaptatif. Aucune baisse de qualité en cas d’affluence — même pendant les grands matchs de football ou les courses automobiles.",
     color: "text-france-400",
     gradient: "from-france-600/25 to-france-400/10",
     border: "border-france-500/20",

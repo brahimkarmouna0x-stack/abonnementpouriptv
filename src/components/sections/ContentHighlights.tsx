@@ -7,7 +7,7 @@ const highlights = [
     title: "Télévision en direct",
     description:
       "Toutes les chaînes françaises et néerlandaises, la TV régionale et des centaines de chaînes d’info internationales — en direct et sans latence.",
-    bullets: ["TF1, France 2 & 3", "Canal+, M6, Arte", "NPO, RTL, SBS6"],
+    bullets: ["Chaînes généralistes FR", "Chaînes cinéma & culture", "Chaînes publiques & privées NL"],
     color: "text-france-400",
     gradient: "from-france-600/25 to-france-400/10",
     border: "border-france-500/25",
@@ -32,8 +32,8 @@ const highlights = [
     eyebrow: "Toutes les grandes compétitions",
     title: "Sport & événements",
     description:
-      "De la Ligue 1 et la Ligue des Champions à la Formule 1, Roland-Garros et les Jeux olympiques — ne manquez plus aucun match.",
-    bullets: ["Ligue 1 & LDC", "Formule 1 en direct", "Tennis & cyclisme"],
+      "Du football aux grandes compétitions européennes, en passant par le sport automobile, le tennis et bien plus — ne manquez plus aucun match.",
+    bullets: ["Football en direct", "Sport automobile", "Tennis & cyclisme"],
     color: "text-france-400",
     gradient: "from-france-600/25 to-france-400/10",
     border: "border-france-500/25",

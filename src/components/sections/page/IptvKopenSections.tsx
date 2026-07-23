@@ -12,7 +12,7 @@ const checklistItems = [
   {
     icon: Info,
     title: "Comparez l’offre de chaînes",
-    desc: "Tous les forfaits IPTV ne contiennent pas les mêmes chaînes. Vérifiez que les chaînes françaises et néerlandaises, les chaînes sport (BeIN Sports, Canal+, ESPN) et vos chaînes internationales préférées sont incluses.",
+    desc: "Tous les forfaits IPTV ne contiennent pas les mêmes chaînes. Vérifiez que les chaînes françaises et néerlandaises, les chaînes de sport et vos chaînes internationales préférées sont incluses.",
     color: "text-rouge-400",
     gradient: "from-rouge-600/25 to-rouge-500/10",
     border: "border-rouge-500/20",

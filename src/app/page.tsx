@@ -27,6 +27,10 @@ const HowItWorks = dynamic(
   () => import("@/components/sections/HowItWorks"),
   { ssr: true },
 );
+const WatchEverywhere = dynamic(
+  () => import("@/components/sections/WatchEverywhere"),
+  { ssr: true },
+);
 const AboutIPTVStreaming = dynamic(
   () => import("@/components/sections/AboutIPTVStreaming"),
   { ssr: true },
@@ -102,6 +106,7 @@ export default function Home() {
       />
       <Hero />
       <FeatureMarquee />
+      <WatchEverywhere />
       <HowItWorks />
       <AboutIPTVStreaming />
       <Testimonials />

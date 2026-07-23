@@ -124,10 +124,10 @@ const aanbieder: SixteenSectionContent = {
     title: "Fournisseur IPTV : à quelle offre pouvez-vous vous attendre ?",
     subtitle: "En tant que fournisseur IPTV avec ses propres serveurs, nous garantissons cette offre.",
     channelGroups: [
-      { name: "France & Pays-Bas", items: ["TF1 HD", "France 2 HD", "Canal+ HD", "M6 HD", "NPO 1 HD", "RTL 5 HD", "BeIN Sports HD", "National Geographic HD"] },
-      { name: "Sport (international)", items: ["Sky Sports UK", "DAZN Italie/Espagne", "Eleven Sports", "Sport TV Portugal", "TSN Canada", "SuperSport Afrique du Sud", "Optus Sport Australie"] },
-      { name: "Divertissement", items: ["AMC", "FX", "TNT Series", "Comedy Central US", "Syfy", "E! Entertainment", "AXN", "13ème Rue"] },
-      { name: "Documentaires / culture", items: ["History Channel", "Discovery Science", "Animal Planet", "Nat Geo Wild", "CBS Reality", "BBC Earth", "Travel Channel"] },
+      { name: "France & Pays-Bas", items: ["Généralistes FR HD", "Chaînes publiques FR HD", "Cinéma HD", "Divertissement HD", "Chaînes publiques NL HD", "Chaînes privées NL HD", "Chaînes sport HD", "Documentaires HD"] },
+      { name: "Sport (international)", items: ["Sport britannique", "Sport italien & espagnol", "Football international", "Sport portugais", "Sport nord-américain", "Sport africain", "Sport océanien"] },
+      { name: "Divertissement", items: ["Séries US", "Chaînes fiction", "Comédie", "Science-fiction", "Divertissement & people", "Chaînes action", "Chaînes thriller"] },
+      { name: "Documentaires / culture", items: ["Chaînes histoire", "Science & découverte", "Nature & animaux", "Faune sauvage", "Société & culture", "Découverte & nature", "Voyage"] },
     ],
   },
 

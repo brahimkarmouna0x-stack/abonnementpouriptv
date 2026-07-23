@@ -177,7 +177,7 @@ const Hero = ({ pillText, title, subtitle, bgImage }: HeroProps) => {
               <div className="hero-float-card absolute -left-10 top-10 z-20 flex items-center gap-2 rounded-2xl border border-france-500/30 bg-france-950/80 px-4 py-3 backdrop-blur-md shadow-2xl">
                 <span className="badge-live">LIVE</span>
                 <span className="text-sm font-semibold text-blanc-50">
-                  Ligue 1
+                  Sport en direct
                 </span>
               </div>
               <div

@@ -1,51 +1,39 @@
-import Image from "next/image";
+import {
+  Clapperboard,
+  Film,
+  Baby,
+  Popcorn,
+  Sparkles,
+  Globe2,
+  Tv,
+  type LucideIcon,
+} from "lucide-react";
 
-const PARTNERS = [
-  {
-    name: "Netflix",
-    label: "Streaming via IPTV",
-    logo: "/images-/netflix.webp",
-    imageClass: "scale-90",
-  },
-  {
-    name: "Apple TV",
-    label: "Streaming via IPTV",
-    logo: "/images-/apple-2.webp",
-    imageClass: "scale-95",
-  },
-  {
-    name: "Disney+",
-    label: "Streaming via IPTV",
-    logo: "/images-/disney.webp",
-    imageClass: "scale-100",
-  },
-  {
-    name: "HBO Max",
-    label: "Streaming via IPTV",
-    logo: "/images-/hbomax.webp",
-    imageClass: "scale-95",
-  },
-  {
-    name: "Prime Video",
-    label: "Streaming via IPTV",
-    logo: "/images-/prime-video.webp",
-    imageClass: "scale-105",
-  },
-  {
-    name: "Videoland",
-    label: "Streaming via IPTV",
-    logo: "/images-/video-land.webp",
-    imageClass: "scale-110",
-  },
-  {
-    name: "BBC",
-    label: "Streaming via IPTV",
-    logo: "/images-/bbc.webp",
-    imageClass: "scale-95",
-  },
+/**
+ * Original "content categories" showcase.
+ *
+ * NOTE: This section previously displayed third-party streaming-platform
+ * logos (Netflix, Disney+, HBO Max, Prime Video, Videoland, BBC, Apple TV)
+ * labelled "Streaming via IPTV". Those trademarks were removed — the site
+ * has no licensing or partnership with those services and must not imply
+ * one. Use generic content categories with in-house icons only. Do not
+ * reintroduce third-party brand logos without documented authorization.
+ */
+const CATEGORIES: {
+  name: string;
+  label: string;
+  icon: LucideIcon;
+}[] = [
+  { name: "Nouveautés ciné", label: "Films à la demande", icon: Popcorn },
+  { name: "Séries populaires", label: "Saisons complètes", icon: Clapperboard },
+  { name: "Grands classiques", label: "Cinémathèque", icon: Film },
+  { name: "Documentaires", label: "Nature, science & histoire", icon: Tv },
+  { name: "Chaînes jeunesse", label: "Contenu famille", icon: Baby },
+  { name: "Contenu international", label: "190+ pays", icon: Globe2 },
+  { name: "Sélection premium", label: "4K Ultra HD", icon: Sparkles },
 ];
 
-const LOOP_PARTNERS = [...PARTNERS, ...PARTNERS, ...PARTNERS];
+const LOOP_CATEGORIES = [...CATEGORIES, ...CATEGORIES, ...CATEGORIES];
 
 const Partners = () => {
   return (
@@ -58,47 +46,46 @@ const Partners = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mx-auto mb-10 max-w-3xl text-center sm:mb-14">
           <span className="inline-flex rounded-full border border-france-300/20 bg-france-500/15 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.18em] text-france-100">
-            Premium streaming
+            Bibliothèque VOD
           </span>
           <h2 className="mt-5 font-display text-4xl font-black tracking-tight text-blanc-50 sm:text-6xl">
             Séries & <span className="text-gradient">Films</span>
           </h2>
           <p className="mx-auto mt-5 max-w-2xl text-base font-medium leading-8 text-blanc-300 sm:text-lg">
-            Toutes les séries et tous les films inclus. Choisissez parmi des
-            milliers de chaînes et de séries en qualité HD.
+            Une vaste bibliothèque de films et de séries à la demande, classée
+            par catégories, en qualité HD et 4K.
           </p>
         </div>
 
         <div className="relative overflow-hidden rounded-[2rem] border border-blanc-800/20 bg-blanc-50/[0.045] px-3 py-7 shadow-[0_24px_80px_-48px_rgba(34,211,238,0.7),inset_0_1px_0_rgba(255,255,255,0.08)] sm:px-5 sm:py-9">
           <div className="animate-marquee mask-fade-edges flex w-fit items-center gap-4 py-3 will-change-transform sm:gap-6">
-            {LOOP_PARTNERS.map((partner, index) => (
-              <article
-                key={`${partner.name}-${index}`}
-                className="group relative flex h-40 w-36 shrink-0 flex-col justify-between overflow-hidden rounded-[1.5rem] border border-blanc-800/20 bg-france-950/85 p-4 shadow-[0_20px_55px_-38px_rgba(15,23,42,1)] transition-colors hover:border-france-300/40 hover:bg-france-950 sm:h-48 sm:w-44 sm:p-5 before:content-[''] before:absolute before:inset-x-5 before:top-0 before:h-px before:bg-linear-to-r before:from-transparent before:via-white/25 before:to-transparent"
-                aria-hidden={index >= PARTNERS.length}
-              >
-                <div className="flex h-24 items-center justify-center rounded-2xl border border-blanc-800/20 bg-blanc-50/[0.06] px-4 sm:h-28">
-                  <Image
-                    src={partner.logo}
-                    alt={partner.name}
-                    width={180}
-                    height={92}
-                    quality={60}
-                    sizes="(max-width: 640px) 128px, 164px"
-                    className={`h-full max-h-18 w-full object-contain drop-shadow-[0_12px_26px_rgba(0,0,0,0.35)] transition duration-300 group-hover:opacity-100 ${partner.imageClass}`}
-                  />
-                </div>
+            {LOOP_CATEGORIES.map((category, index) => {
+              const Icon = category.icon;
+              return (
+                <article
+                  key={`${category.name}-${index}`}
+                  className="group relative flex h-40 w-36 shrink-0 flex-col justify-between overflow-hidden rounded-[1.5rem] border border-blanc-800/20 bg-france-950/85 p-4 shadow-[0_20px_55px_-38px_rgba(15,23,42,1)] transition-colors hover:border-france-300/40 hover:bg-france-950 sm:h-48 sm:w-44 sm:p-5 before:content-[''] before:absolute before:inset-x-5 before:top-0 before:h-px before:bg-linear-to-r before:from-transparent before:via-white/25 before:to-transparent"
+                  aria-hidden={index >= CATEGORIES.length}
+                >
+                  <div className="flex h-24 items-center justify-center rounded-2xl border border-blanc-800/20 bg-blanc-50/[0.06] px-4 sm:h-28">
+                    <Icon
+                      size={44}
+                      className="text-france-300 drop-shadow-[0_12px_26px_rgba(0,0,0,0.35)] transition duration-300 group-hover:scale-110"
+                      aria-hidden="true"
+                    />
+                  </div>
 
-                <div>
-                  <h3 className="text-sm font-bold tracking-tight text-blanc-50 sm:text-base">
-                    {partner.name}
-                  </h3>
-                  <p className="mt-1 text-[10px] font-bold uppercase tracking-[0.16em] text-france-100/65">
-                    {partner.label}
-                  </p>
-                </div>
-              </article>
-            ))}
+                  <div>
+                    <h3 className="text-sm font-bold tracking-tight text-blanc-50 sm:text-base">
+                      {category.name}
+                    </h3>
+                    <p className="mt-1 text-[10px] font-bold uppercase tracking-[0.16em] text-france-100/65">
+                      {category.label}
+                    </p>
+                  </div>
+                </article>
+              );
+            })}
           </div>
         </div>
       </div>

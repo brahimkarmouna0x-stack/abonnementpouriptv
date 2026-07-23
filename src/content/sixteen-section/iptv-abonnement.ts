@@ -124,10 +124,10 @@ const abonnement: SixteenSectionContent = {
     title: "Abonnement IPTV : quelles chaînes recevez-vous avec votre abonnement IPTV ?",
     subtitle: "Un aperçu de la vaste offre incluse dans chaque forfait.",
     channelGroups: [
-      { name: "Chaînes françaises", items: ["TF1, France 2, 3 HD", "Canal+, M6, Arte HD", "BeIN Sports 1-3", "RMC Sport 1-4", "TV5 Monde, C8", "Ciné+, OCS"] },
-      { name: "Chaînes sport", items: ["BeIN Sports", "Canal+ Sport", "ESPN Full Access", "DAZN 1-9", "Sky Sports (UK)", "Ziggo Sport Totaal"] },
-      { name: "Films & séries", items: ["HBO 1-4", "Paramount Network", "Universal Channel", "OCS Max", "Sony Movies", "FilmBox Arthouse"] },
-      { name: "Chaînes internationales", items: ["BBC One", "CNN International", "Al Jazeera", "Deutsche Welle", "France 24", "NPO 1, 2, 3"] },
+      { name: "Chaînes françaises", items: ["Généralistes HD", "Cinéma & culture HD", "Chaînes sport", "Chaînes football", "Chaînes francophones", "Cinéma premium"] },
+      { name: "Chaînes sport", items: ["Sport en direct", "Football", "Sport international", "Sport automobile", "Sports de combat", "Sport à la demande"] },
+      { name: "Films & séries", items: ["Chaînes cinéma", "Séries premium", "Chaînes divertissement", "Cinéma à la demande", "Films récents", "Cinéma d’auteur"] },
+      { name: "Chaînes internationales", items: ["Info britannique", "Info internationale", "Actualités arabes", "Chaînes allemandes", "Info française", "Chaînes publiques NL"] },
     ],
   },
 
@@ -194,7 +194,7 @@ const abonnement: SixteenSectionContent = {
       },
       {
         question: "Sport inclus : quelles chaînes sport contient l’abonnement IPTV ?",
-        answer: "Oui, le sport est entièrement inclus. Vous recevez BeIN Sports, Canal+ Sport, RMC Sport, tous les matchs de Ligue 1 et d’Eredivisie, la Ligue des Champions, la Formule 1, le MotoGP, la NBA, la NFL, l’UFC et des chaînes internationales comme Sky Sports et DAZN."
+        answer: "Oui, un large choix de chaînes de sport est inclus : football, sport automobile, sports moto, basket, sports de combat et bien d’autres disciplines, ainsi que des chaînes de sport internationales. L’offre disponible peut varier selon la région."
       },
       {
         question: "Comment résilier mon abonnement IPTV ?",

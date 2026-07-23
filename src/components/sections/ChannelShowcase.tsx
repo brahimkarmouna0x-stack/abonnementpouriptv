@@ -1,31 +1,35 @@
+// NOTE: These are GENERIC content categories, not named third-party
+// broadcasters. The previous version listed specific broadcaster/channel
+// trademarks (beIN Sports, Canal+, ESPN, BBC, National Geographic, …) framed as
+// included channels. Those were removed for trademark/broadcast-licensing
+// compliance. Do not reintroduce named third-party channels as "included"
+// without a documented carriage/distribution licence.
 const dutchChannels = [
-  { name: "TF1", tag: "Généraliste" },
-  { name: "France 2", tag: "Public" },
-  { name: "France 3", tag: "Public" },
-  { name: "M6", tag: "Divertissement" },
-  { name: "Canal+", tag: "Ciné & Sport" },
-  { name: "BeIN Sports", tag: "Sport" },
-  { name: "RMC Sport", tag: "Sport" },
-  { name: "NPO 1", tag: "Public NL" },
-  { name: "RTL 4", tag: "Divertissement" },
-  { name: "SBS6", tag: "Divertissement" },
-  { name: "Ziggo Sport", tag: "Sport" },
-  { name: "ESPN", tag: "Sport" },
+  { name: "Chaînes généralistes FR", tag: "Généraliste" },
+  { name: "Chaînes publiques FR", tag: "Public" },
+  { name: "Divertissement FR", tag: "Divertissement" },
+  { name: "Cinéma & séries", tag: "Ciné" },
+  { name: "Sport en direct", tag: "Sport" },
+  { name: "Football", tag: "Sport" },
+  { name: "Chaînes publiques NL", tag: "Public NL" },
+  { name: "Divertissement NL", tag: "Divertissement" },
+  { name: "Chaînes régionales NL", tag: "Régional" },
+  { name: "Chaînes sport NL", tag: "Sport" },
 ];
 
 const internationalChannels = [
-  { name: "BBC One", tag: "R-U" },
-  { name: "CNN", tag: "Actu" },
-  { name: "Discovery", tag: "Docu" },
-  { name: "National Geographic", tag: "Docu" },
-  { name: "Fox Sports", tag: "Sport" },
-  { name: "Arte", tag: "Culture" },
-  { name: "Eurosport", tag: "Sport" },
-  { name: "Al Jazeera", tag: "Actu" },
-  { name: "TV5 Monde", tag: "Français" },
-  { name: "Sky Sports", tag: "Sport" },
-  { name: "DAZN", tag: "Sport" },
-  { name: "RTS", tag: "Suisse" },
+  { name: "Chaînes info (R-U)", tag: "R-U" },
+  { name: "Actualités internationales", tag: "Actu" },
+  { name: "Documentaires", tag: "Docu" },
+  { name: "Découverte & nature", tag: "Docu" },
+  { name: "Sport international", tag: "Sport" },
+  { name: "Chaînes culture", tag: "Culture" },
+  { name: "Sport automobile", tag: "Sport" },
+  { name: "Actualités arabes", tag: "Actu" },
+  { name: "Chaînes francophones", tag: "Français" },
+  { name: "Sports de combat", tag: "Sport" },
+  { name: "Chaînes cinéma", tag: "Ciné" },
+  { name: "Chaînes suisses", tag: "Suisse" },
 ];
 
 interface ChannelPillProps {

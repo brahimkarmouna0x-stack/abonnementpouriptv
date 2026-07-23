@@ -3,14 +3,26 @@ import { useState, useEffect, useCallback } from "react";
 import { type Trending, trendingNow } from "@/constants/trending-data";
 import {
   type TMDBItem,
-  type ChannelLogo,
-  type SportsEvent,
   TMDB_API_KEY,
-  SPORTSDB_API_KEY,
   TMDB_BASE_URL,
   IMAGE_BASE_URL,
   FALLBACK_IMAGE,
 } from "@/lib/tmdb";
+
+/**
+ * Popular-content discovery hook.
+ *
+ * Movie/series metadata comes from the TMDB API (attributed on the page — see
+ * TMDB_ATTRIBUTION). This is an editorial "what's popular in cinema/TV"
+ * discovery feature and does not assert that any specific title is distributed
+ * by this service.
+ *
+ * NOTE: The previous version also fetched channel logos from iptv-org and live
+ * event thumbnails from TheSportsDB and presented them as available live
+ * channels/events. Those third-party feeds had no verified licensing and
+ * implied carriage of specific channels/broadcasts, so they were removed. The
+ * "live" tab now shows generic content categories only.
+ */
 
 const genreMap = new Map<number, string>();
 
@@ -19,10 +31,10 @@ const fetchGenres = async () => {
   try {
     const [mG, sG] = await Promise.all([
       fetch(
-          `${TMDB_BASE_URL}/genre/movie/list?api_key=${TMDB_API_KEY}&language=nl-NL`,
-        ),
-        fetch(
-          `${TMDB_BASE_URL}/genre/tv/list?api_key=${TMDB_API_KEY}&language=nl-NL`,
+        `${TMDB_BASE_URL}/genre/movie/list?api_key=${TMDB_API_KEY}&language=nl-NL`,
+      ),
+      fetch(
+        `${TMDB_BASE_URL}/genre/tv/list?api_key=${TMDB_API_KEY}&language=nl-NL`,
       ),
     ]);
 
@@ -63,24 +75,15 @@ const mapTMDBItem = (item: TMDBItem, type: "movies" | "series") => ({
   type,
 });
 
-const mapSportsItem = (event: SportsEvent) => ({
-  id: event.idEvent,
-  title: event.strEvent,
-  quality: event.strStatus === "Started" ? "LIVE" : "HD",
-  genre: event.strSport,
-  rating: 8.0,
-  popularity: 80,
-  date: event.dateEvent
-    ? new Date(event.dateEvent).getTime()
-    : Date.now(),
-  image: event.strThumb,
-  type: "sports" as const,
-});
+// Generic, non-branded "live" categories for the Live tab (no third-party logos).
+const STATIC_LIVE_CONTENT: Trending[] = trendingNow
+  .filter((i) => i.type === "lives")
+  .map((i) => ({ ...i, rating: 8.5, popularity: 50, date: Date.now() }));
 
 export const usePopularContent = () => {
   const [trendingContent, setTrendingContent] = useState<Trending[]>([]);
-  const [liveContent, setLiveContent] = useState<Trending[]>([]);
-  const [sportsContent, setSportsContent] = useState<Trending[]>([]);
+  const [liveContent] = useState<Trending[]>(STATIC_LIVE_CONTENT);
+  const [sportsContent] = useState<Trending[]>([]);
   const [loading, setLoading] = useState(true);
   const [loadingMore, setLoadingMore] = useState(false);
 
@@ -97,7 +100,7 @@ export const usePopularContent = () => {
       try {
         await fetchGenres();
 
-        const [mRes, sRes, lRes, sportsRes] = await Promise.all([
+        const [mRes, sRes] = await Promise.all([
           fetch(
             `${TMDB_BASE_URL}/discover/movie?api_key=${TMDB_API_KEY}&language=nl-NL&sort_by=popularity.desc&page=1`,
             { signal: controller.signal },
@@ -106,28 +109,10 @@ export const usePopularContent = () => {
             `${TMDB_BASE_URL}/discover/tv?api_key=${TMDB_API_KEY}&language=nl-NL&sort_by=popularity.desc&page=1`,
             { signal: controller.signal },
           ),
-          fetch("https://iptv-org.github.io/api/logos.json", {
-            signal: controller.signal,
-          }),
-          fetch(
-            `https://www.thesportsdb.com/api/v1/json/${SPORTSDB_API_KEY}/eventslive.php`,
-            { signal: controller.signal },
-          ),
         ]);
 
         const movies = mRes.ok ? await mRes.json() : { results: [] };
         const series = sRes.ok ? await sRes.json() : { results: [] };
-        const logos = lRes.ok ? await lRes.json() : [];
-
-        let sportsData: { events: SportsEvent[] } = { events: [] };
-        if (sportsRes.ok) {
-          const text = await sportsRes.text();
-          try {
-            sportsData = JSON.parse(text);
-          } catch {
-            console.warn("Sports API returned invalid JSON, skipping...");
-          }
-        }
 
         const mappedMovies = (movies.results || []).map((item: TMDBItem) =>
           mapTMDBItem(item, "movies"),
@@ -136,37 +121,7 @@ export const usePopularContent = () => {
           mapTMDBItem(item, "series"),
         );
 
-        const mappedLives = (Array.isArray(logos) ? logos : [])
-          .filter(
-            (item: ChannelLogo) => item && item.channel,
-          )
-          .slice(0, 500)
-          .map((item: ChannelLogo) => {
-            const cleanTitle = item.channel
-              .split(".")[0]
-              .replace(/([A-Z])/g, " $1")
-              .trim();
-            return {
-              title: cleanTitle,
-              quality: "LIVE",
-              genre: "Live TV",
-              rating: 8.5,
-              popularity: 90,
-              date: Date.now(),
-              image: item.url || FALLBACK_IMAGE,
-              type: "lives" as const,
-            };
-          });
-
-        const mappedSports = (sportsData.events || [])
-          .filter(
-            (event: SportsEvent) => event && event.strThumb,
-          )
-          .map((event: SportsEvent) => mapSportsItem(event)) as Trending[];
-
         setTrendingContent([...mappedMovies, ...mappedSeries] as Trending[]);
-        setLiveContent(mappedLives as Trending[]);
-        setSportsContent(mappedSports);
         setMoviePage(2);
         setTvPage(2);
       } catch (error) {
@@ -177,7 +132,7 @@ export const usePopularContent = () => {
           return;
 
         console.error("Initial fetch failed", error);
-        // Fall back to static trending data
+        // Fall back to static (generic, non-branded) trending data
         setTrendingContent(
           trendingNow
             .filter((i) => i.type !== "lives")
@@ -185,16 +140,6 @@ export const usePopularContent = () => {
               ...i,
               rating: Number(i.rating) || 8.0,
               popularity: 50,
-              date: Date.now(),
-            })) as Trending[],
-        );
-        setLiveContent(
-          trendingNow
-            .filter((i) => i.type === "lives")
-            .map((i) => ({
-              ...i,
-              rating: 8.5,
-              popularity: 10,
               date: Date.now(),
             })) as Trending[],
         );

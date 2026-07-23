@@ -1,30 +1,32 @@
 import { CheckCircle2 } from "lucide-react";
 
 const nlChannelGroups = [
+  // NOTE: Generic content categories — not named third-party broadcasters.
+  // Specific channel trademarks were removed for broadcast-licensing compliance.
   {
     category: "Chaînes françaises",
-    channels: ["TF1 HD", "France 2 HD", "France 3 HD", "Canal+ HD", "M6 HD", "Arte HD"],
+    channels: ["Généralistes HD", "Chaînes publiques HD", "Cinéma & séries HD", "Divertissement HD", "Culture HD", "Chaînes régionales FR"],
     color: "text-france-400",
     border: "border-france-500/20",
     bg: "bg-france-500/5",
   },
   {
     category: "Chaînes néerlandaises",
-    channels: ["NPO 1 HD", "NPO 2 HD", "NPO 3 HD", "RTL 4 HD", "SBS6 HD", "Veronica HD"],
+    channels: ["Chaînes publiques HD", "Chaînes privées HD", "Divertissement HD", "Chaînes famille HD", "Chaînes lifestyle HD", "Chaînes régionales NL"],
     color: "text-rouge-400",
     border: "border-rouge-500/20",
     bg: "bg-rouge-500/5",
   },
   {
     category: "Sport & actualités",
-    channels: ["BeIN Sports HD", "Canal+ Sport", "ESPN HD", "Ziggo Sport HD", "France 24", "LCI"],
+    channels: ["Sport en direct HD", "Football HD", "Sport automobile HD", "Chaînes info FR", "Actualités internationales", "Info en continu"],
     color: "text-france-400",
     border: "border-france-500/20",
     bg: "bg-france-500/5",
   },
   {
     category: "TV régionale (NL)",
-    channels: ["NH Nieuws", "Omroep West", "L1 TV", "RTV Oost", "Omroep Brabant", "TV Gelderland"],
+    channels: ["Chaînes régionales HD", "Info locale", "Chaînes provinciales", "Actualités régionales", "Culture régionale", "Sport régional"],
     color: "text-rouge-400",
     border: "border-rouge-500/20",
     bg: "bg-rouge-500/5",
@@ -98,15 +100,15 @@ export function IptvNederlandZenders() {
 const nlFaqs = [
   {
     q: "Quelles chaînes sont disponibles via l’IPTV Pays-Bas ?",
-    a: "Via l’IPTV aux Pays-Bas, vous regardez toutes les chaînes françaises (TF1, France 2/3, Canal+, M6), néerlandaises (NPO 1/2/3, RTL, SBS6), les chaînes sport (BeIN Sports, ESPN, Ziggo Sport) et les chaînes régionales. Le tout en HD ou 4K — sans frais supplémentaires.",
+    a: "Via l’IPTV aux Pays-Bas, vous regardez un large choix de chaînes françaises (généralistes, publiques, cinéma), néerlandaises (publiques, privées), des chaînes de sport, d’actualités et régionales. Le tout en HD ou 4K.",
   },
   {
     q: "L’IPTV est-elle disponible aux Pays-Bas sans ligne fixe ?",
     a: "Oui. L’IPTV fonctionne via votre connexion internet existante : fibre, câble ou même internet mobile 4G/5G. Vous n’avez besoin ni de câble coaxial, ni de parabole, ni de technicien. Branchez, configurez, regardez.",
   },
   {
-    q: "Puis-je regarder la Ligue 1 en direct via l’IPTV Pays-Bas ?",
-    a: "Absolument. Notre forfait IPTV inclut BeIN Sports et Canal+ Sport en HD, avec tous les matchs de Ligue 1, l’Eredivisie, la Ligue des Champions, l’Europa League et les coupes nationales. Aussi disponible sur mobile, tablette et Smart TV.",
+    q: "Puis-je regarder le football en direct via l’IPTV Pays-Bas ?",
+    a: "Nos forfaits IPTV incluent des chaînes de sport en direct en HD et 4K, avec une large couverture du football et des grandes compétitions. Le contenu disponible dépend de la région et peut évoluer. Regardez sur mobile, tablette et Smart TV.",
   },
 ];
 

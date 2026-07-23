@@ -105,7 +105,7 @@ export const AUTHORITY_SECTIONS: Record<string, AuthoritySectionsContent> = {
         {
           h3: "L’IPTV est-il légal et sûr aux Pays-Bas ?",
           body:
-            "Regarder l’IPTV est autorisé aux Pays-Bas et nous utilisons des serveurs chiffrés et stables. Nous recommandons toujours de choisir un fournisseur IPTV fiable avec une période d’essai, des conditions claires et un service client francophone — exactement ce que propose Abonnement Pour IPTV.",
+            "L’IPTV est une technologie de streaming ; la légalité d’un service dépend de la détention des droits de diffusion appropriés. Nous recommandons toujours de choisir un fournisseur IPTV disposant des droits requis, avec des conditions claires et un service client francophone, et de vérifier la réglementation locale applicable à votre situation.",
         },
       ],
       links: [
@@ -142,7 +142,7 @@ export const AUTHORITY_SECTIONS: Record<string, AuthoritySectionsContent> = {
       ratingValue: 4.8,
       reviewCount: 2148,
       items: [
-        { author: "Marc Lefebvre", location: "Amsterdam", date: "2026-04-18", rating: 5, body: "Enfin un service IPTV sans coupure. La Ligue 1 en 4K est fantastique et le service client répond vite." },
+        { author: "Marc Lefebvre", location: "Amsterdam", date: "2026-04-18", rating: 5, body: "Enfin un service IPTV sans coupure. Le football en 4K est fantastique et le service client répond vite." },
         { author: "Sabrina Bakker", location: "Utrecht", date: "2026-03-29", rating: 5, body: "Configuré en 5 minutes et utilisable sur tous les appareils de la maison. Bien moins cher que mon ancien abonnement câble." },
         { author: "Youssef El Amrani", location: "Rotterdam", date: "2026-05-02", rating: 4, body: "Énormément de chaînes et de films, aussi à l’international. Qualité d’image au top, un redémarrage de temps en temps mais sinon parfait." },
         { author: "Linda Janssen", location: "Eindhoven", date: "2026-05-21", rating: 5, body: "La période d’essai m’a convaincue tout de suite. Fonctionne parfaitement sur ma TV Samsung et le Firestick de mon fils." },
@@ -401,17 +401,17 @@ export const AUTHORITY_SECTIONS: Record<string, AuthoritySectionsContent> = {
       title: "Une IPTV spécialement adaptée aux",
       titleAccent: "Pays-Bas",
       intro:
-        "Abonnement Pour IPTV est conçu pour le public des Pays-Bas : toutes les chaînes françaises (TF1, Canal+, M6) et néerlandaises (NPO, RTL, SBS), la Ligue 1, l’Eredivisie et la Ligue des Champions, plus des milliers de chaînes internationales. Des serveurs proches des Pays-Bas assurent un flux fluide.",
+        "Abonnement Pour IPTV est conçu pour le public des Pays-Bas : un large choix de chaînes françaises (généralistes, cinéma, sport) et néerlandaises (publiques, privées), du football et des grandes compétitions, plus des milliers de chaînes internationales. Des serveurs proches des Pays-Bas assurent un flux fluide.",
       blocks: [
         {
           h3: "Toutes les chaînes dans une seule interface",
           body:
-            "Vous trouvez toutes les grandes chaînes françaises — TF1, France 2 et 3, Canal+, M6, Arte — ainsi que les chaînes néerlandaises NPO 1, 2 et 3, RTL et SBS6, aux côtés de chaînes régionales et thématiques. Le tout classé clairement avec un EPG complet.",
+            "Vous trouvez un large choix de grandes chaînes françaises — généralistes, publiques, cinéma et culture — ainsi que les chaînes publiques et privées néerlandaises, aux côtés de chaînes régionales et thématiques. Le tout classé clairement avec un EPG complet.",
         },
         {
           h3: "Le sport et les événements en direct",
           body:
-            "Ne manquez aucun match : Ligue 1, Eredivisie, Coupe de France, Formule 1, Ligue des Champions et tournois internationaux se regardent en direct en 4K via BeIN Sports, Canal+, ESPN et Ziggo Sport, tous inclus dans votre abonnement.",
+            "Ne manquez aucun match : football, coupes nationales, sport automobile, grandes compétitions européennes et tournois internationaux se regardent en direct en 4K via un large choix de chaînes de sport incluses dans votre abonnement. L’offre disponible peut varier selon la région.",
         },
         {
           h3: "Serveurs et support adaptés aux Pays-Bas",
@@ -453,8 +453,8 @@ export const AUTHORITY_SECTIONS: Record<string, AuthoritySectionsContent> = {
       ratingValue: 4.9,
       reviewCount: 1675,
       items: [
-        { author: "Henri Bosch", location: "Nimègue", date: "2026-04-16", rating: 5, body: "Toutes les chaînes françaises et NPO/RTL présentes et en haute qualité. On se croirait devant sa TV habituelle." },
-        { author: "Lucie Leroy", location: "Dordrecht", date: "2026-03-19", rating: 5, body: "Ligue 1 en 4K sans saccade, même le dimanche soir. Exactement ce que je cherchais." },
+        { author: "Henri Bosch", location: "Nimègue", date: "2026-04-16", rating: 5, body: "Toutes les chaînes françaises et néerlandaises présentes et en haute qualité. On se croirait devant sa TV habituelle." },
+        { author: "Lucie Leroy", location: "Dordrecht", date: "2026-03-19", rating: 5, body: "Le football en 4K sans saccade, même le dimanche soir. Exactement ce que je cherchais." },
         { author: "Tarik Yilmaz", location: "Zoetermeer", date: "2026-05-07", rating: 4, body: "Beaucoup de chaînes françaises et internationales. Très complet, petite courbe d’apprentissage avec l’application." },
         { author: "Anouk Petit", location: "Maastricht", date: "2026-05-24", rating: 5, body: "Le service client francophone m’a aidé tout de suite. Fonctionne parfaitement dans le Limbourg." },
       ],

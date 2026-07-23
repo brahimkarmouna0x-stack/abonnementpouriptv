@@ -124,10 +124,10 @@ const iptvKopen: SixteenSectionContent = {
     title: "Voici ce que vous recevez en achetant une IPTV chez Abonnement Pour IPTV",
     subtitle: "Une offre de chaînes complète que vous ne trouverez chez aucun autre fournisseur dans cette composition.",
     channelGroups: [
-      { name: "Chaînes françaises", items: ["TF1 HD", "France 2 HD", "Canal+ HD", "M6 HD", "BeIN Sports HD", "Arte HD", "RMC Sport HD", "C8 HD"] },
-      { name: "Sport premium", items: ["Ligue 1 Live", "Eredivisie Live", "Ligue des Champions", "Premier League", "LaLiga", "UFC Fight Pass", "Formule 1", "MotoGP"] },
-      { name: "Films & divertissement", items: ["HBO", "OCS", "Canal+ Cinéma", "National Geographic", "BBC Earth", "Disney Channel", "Cartoon Network", "Comedy Central"] },
-      { name: "Actualités & documentaires", items: ["CNN", "BBC News", "France 24", "Euronews", "NOS Journaal", "LCI", "History Channel", "Animal Planet"] },
+      { name: "Chaînes françaises", items: ["Généralistes HD", "Chaînes publiques HD", "Cinéma HD", "Divertissement HD", "Chaînes sport HD", "Culture HD", "Chaînes régionales", "Musique HD"] },
+      { name: "Sport premium", items: ["Football en direct", "Compétitions européennes", "Grands championnats", "Sport automobile", "Sports moto", "Sports de combat", "Tennis", "Basket"] },
+      { name: "Films & divertissement", items: ["Chaînes cinéma", "Séries premium", "Documentaires", "Découverte & nature", "Chaînes jeunesse", "Dessins animés", "Comédie", "Lifestyle"] },
+      { name: "Actualités & documentaires", items: ["Info internationale", "Info britannique", "Info française", "Actualités en continu", "Journaux NL", "Info régionale", "Chaînes histoire", "Nature & animaux"] },
     ],
   },
 

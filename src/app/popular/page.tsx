@@ -3,9 +3,9 @@ import PopularContent from "@/components/sections/PopularContent";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Contenu IPTV populaire — Films, séries & TV en direct | Abonnement Pour IPTV",
+  title: "Contenu populaire — Films & séries à découvrir | Abonnement Pour IPTV",
   description:
-    "Découvrez les films, séries et chaînes TV en direct les plus regardés via Abonnement Pour IPTV. 140.000+ titres en 4K disponibles pour tous les abonnés.",
+    "Explorez les films et séries les plus populaires du moment et les catégories de contenu proposées par Abonnement Pour IPTV. Données de films/séries fournies par TMDB.",
   path: "/popular",
 });
 

@@ -4,7 +4,7 @@ const LINK = {
   kopen: { label: "Acheter IPTV", href: "/iptv-kopen", description: "Achetez une IPTV immédiatement avec un paiement sécurisé et une activation en 5 minutes." },
   abonnement: { label: "Abonnement IPTV", href: "/iptv-abonnement", description: "Comparez tous les abonnements IPTV avec des durées flexibles et la qualité 4K." },
   aanbieder: { label: "Fournisseur IPTV", href: "/iptv-aanbieder", description: "Découvrez pourquoi Abonnement Pour IPTV est le meilleur fournisseur IPTV des Pays-Bas." },
-  nederland: { label: "IPTV Pays-Bas", href: "/iptv-nederland", description: "Toutes les chaînes françaises et néerlandaises, la Ligue 1 et le sport en direct en 4K." },
+  nederland: { label: "IPTV Pays-Bas", href: "/iptv-nederland", description: "Toutes les chaînes françaises et néerlandaises, le football et le sport en direct en 4K." },
   smarters: { label: "IPTV Smarters Pro", href: "/iptv-smarters-pro", description: "Configurez IPTV Smarters Pro avec M3U ou Xtream Codes — pas à pas." },
 };
 
@@ -74,7 +74,7 @@ const home: SixteenSectionContent = {
     features: [
       { title: "4K & 8K Ultra HD", desc: "Une image ultra-nette avec HDR. Streamez films, sport et séries dans la plus haute résolution, sans saccades." },
       { title: "Zéro coupure garantie", desc: "La technologie de débit adaptatif ajuste automatiquement la qualité à votre connexion. Aucun blocage pendant le sport ou les films." },
-      { title: "Toutes les chaînes françaises & NL", desc: "TF1, France 2/3, Canal+, M6, Arte, ainsi que NPO 1/2/3, RTL, SBS6, BeIN Sports, ESPN et les chaînes régionales en HD et 4K." },
+      { title: "Toutes les chaînes françaises & NL", desc: "Un large choix de chaînes françaises (généralistes, publiques, cinéma, culture) et néerlandaises (publiques, privées, sport) ainsi que les chaînes régionales, en HD et 4K." },
       { title: "Fonctionne sur chaque appareil", desc: "Smart TV, Fire TV Stick, Android TV, Apple TV, iPhone, iPad, Windows, Mac et box MAG. Un abonnement, tous vos écrans." },
       { title: "Bibliothèque VOD complète", desc: "140.000+ films et séries à la demande, avec sous-titres. Toujours quelque chose de nouveau à découvrir, sans frais supplémentaires." },
       { title: "Période d’essai gratuite", desc: "Testez le service complet une heure gratuitement — sans carte bancaire ni risque. Découvrez pourquoi Abonnement Pour IPTV est le meilleur choix." },
@@ -125,9 +125,9 @@ const home: SixteenSectionContent = {
     title: "31.000+ chaînes de plus de 190 pays",
     subtitle: "Des meilleures chaînes françaises et néerlandaises au sport international — toutes les chaînes premium au même endroit.",
     channelGroups: [
-      { name: "Offre française & NL", items: ["TF1, France 2, 3", "Canal+, M6, Arte", "NPO 1, 2, 3", "RTL 4, 5, 7, 8", "BeIN Sports 1-3", "Chaînes régionales", "MTV, Comedy Central, Discovery"] },
-      { name: "Sport en direct", items: ["Ligue 1 & Eredivisie", "Ligue des Champions", "Formule 1", "MotoGP", "UFC & WWE", "NBA & NFL", "Grands Chelems de tennis"] },
-      { name: "Chaînes internationales", items: ["BBC, CNN, Sky News", "HBO, FOX, National Geographic", "Disney Channel, Nickelodeon", "Chaînes allemandes, espagnoles", "Chaînes arabes & turques", "Chaînes africaines & asiatiques"] },
+      { name: "Offre française & NL", items: ["Chaînes généralistes FR", "Chaînes cinéma & culture", "Chaînes publiques NL", "Chaînes privées NL", "Chaînes sport", "Chaînes régionales", "Chaînes musique & divertissement"] },
+      { name: "Sport en direct", items: ["Football", "Compétitions européennes", "Sport automobile", "Sports moto", "Sports de combat", "Basket & sports US", "Tennis"] },
+      { name: "Chaînes internationales", items: ["Chaînes info internationales", "Cinéma & documentaires", "Chaînes jeunesse", "Chaînes allemandes, espagnoles", "Chaînes arabes & turques", "Chaînes africaines & asiatiques"] },
       { name: "Films & séries (VOD)", items: ["Dernières sorties ciné", "Originaux exclusifs", "Coffrets de séries complets", "Top 250 IMDb", "Documentaires", "Films jeunesse"] },
     ],
   },
@@ -201,7 +201,7 @@ const home: SixteenSectionContent = {
       },
       {
         question: "Quelles chaînes françaises, néerlandaises et sportives puis-je regarder ?",
-        answer: "Toutes les chaînes populaires : TF1, France 2/3, Canal+, M6, Arte, ainsi que NPO 1/2/3, RTL, SBS6, ESPN, Ziggo Sport et les chaînes régionales. En plus, la Ligue 1, l’Eredivisie, la Ligue des Champions, la Formule 1, le MotoGP, la NBA, la NFL et plus — en HD et 4K."
+        answer: "Un large choix de chaînes populaires françaises (généralistes, publiques, cinéma) et néerlandaises (publiques, privées, sport) ainsi que les chaînes régionales. En plus, du football, du sport automobile, du basket, du tennis et bien plus — en HD et 4K. L’offre disponible peut varier selon la région."
       },
       {
         question: "Abonnement Pour IPTV est-il sûr et fiable ?",

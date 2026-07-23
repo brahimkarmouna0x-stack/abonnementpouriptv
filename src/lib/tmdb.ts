@@ -36,3 +36,10 @@ export const IMAGE_BASE_URL = "https://image.tmdb.org/t/p/w500";
 
 export const FALLBACK_IMAGE =
   "https://images.unsplash.com/photo-1593784991095-a205069470b6?q=80&w=500";
+
+/**
+ * Required attribution for TMDB API usage (per TMDB terms of use). Must be
+ * displayed wherever TMDB-sourced data (titles, posters, ratings) is shown.
+ */
+export const TMDB_ATTRIBUTION =
+  "Ce produit utilise l’API TMDB mais n’est ni approuvé ni certifié par TMDB. Les données et affiches de films/séries sont fournies à titre informatif.";

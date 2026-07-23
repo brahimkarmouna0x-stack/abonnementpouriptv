@@ -124,10 +124,10 @@ const smartersPro: SixteenSectionContent = {
     title: "Voici les chaînes que vous regardez via IPTV Smarters Pro",
     subtitle: "Un aperçu de l’offre qui apparaît dans l’application après la saisie de vos identifiants.",
     channelGroups: [
-      { name: "Offre française & NL", items: ["TF1 HD", "Canal+ HD", "NPO 1 HD", "RTL 4 HD", "BeIN Sports HD", "Ziggo Sport HD", "Arte HD", "Comedy Central HD"] },
+      { name: "Offre française & NL", items: ["Généralistes FR HD", "Cinéma FR HD", "Chaînes publiques NL HD", "Chaînes privées NL HD", "Chaînes sport HD", "Football HD", "Culture HD", "Comédie HD"] },
       { name: "Films & séries (VOD)", items: ["Dernières sorties ciné", "Originaux exclusifs", "Séries complètes", "Top 250 IMDb", "Documentaires", "Programmes jeunesse"] },
-      { name: "Sport international", items: ["Sky Sports UK", "DAZN", "ESPN USA", "FOX Sports", "Eleven Sports", "SuperSport", "Optus Sport"] },
-      { name: "Actualités & information", items: ["CNN US/International", "BBC World News", "France 24", "LCI", "Euronews", "Al Jazeera"] },
+      { name: "Sport international", items: ["Sport britannique", "Sport à la demande", "Sport américain", "Football international", "Sport européen", "Sport africain", "Sport océanien"] },
+      { name: "Actualités & information", items: ["Info internationale", "Info britannique", "Info française", "Actualités en continu", "Info européenne", "Actualités arabes"] },
     ],
   },
 

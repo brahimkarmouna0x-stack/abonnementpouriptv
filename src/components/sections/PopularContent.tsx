@@ -9,6 +9,7 @@ import { FilterBar } from "./popular/FilterBar";
 import { BrowseCard } from "./popular/BrowseCard";
 import { Skeleton } from "@/components/ui/Skeleton";
 import { type Trending } from "@/constants/trending-data";
+import { TMDB_ATTRIBUTION } from "@/lib/tmdb";
 
 import { ArrowLeft, Search, Loader2 } from "lucide-react";
 
@@ -148,8 +149,9 @@ const PopularContentInner = () => {
               Contenu <span className="text-gradient">populaire</span>
             </h1>
             <p className="text-blanc-400 max-w-xl">
-              Découvrez notre vaste bibliothèque de films, séries et chaînes TV
-              en direct premium du monde entier.
+              Explorez les films et séries les plus populaires du moment, ainsi
+              que les catégories de contenu proposées. Un aperçu pour découvrir
+              les genres disponibles.
             </p>
           </div>
 
@@ -245,6 +247,10 @@ const PopularContentInner = () => {
         item={selectedItem}
         onClose={() => setSelectedItem(null)}
       />
+
+      <p className="mt-16 border-t border-blanc-50/5 pt-6 text-center text-[11px] leading-relaxed text-blanc-600">
+        {TMDB_ATTRIBUTION}
+      </p>
     </div>
   );
 };

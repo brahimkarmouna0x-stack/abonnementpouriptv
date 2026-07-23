@@ -215,17 +215,17 @@ export const faqs = [
   {
     question: "L’IPTV est-il légal aux Pays-Bas ?",
     answer:
-      "Regarder du contenu via IPTV se situe dans une zone grise. Nous vous conseillons de toujours choisir des services disposant des droits appropriés. Abonnement Pour IPTV fournit un service technique de streaming ; vérifiez toujours la législation locale applicable à votre situation.",
+      "L’IPTV est une technologie de diffusion de la télévision via internet. La légalité de tout service dépend de la détention des droits de diffusion appropriés. Nous vous recommandons de toujours choisir un service disposant des droits requis et de vérifier la réglementation locale applicable à votre situation.",
   },
   {
     question: "Quelles chaînes sont disponibles ?",
     answer:
-      "Notre offre comprend toutes les chaînes néerlandaises populaires — NPO 1, 2 et 3, RTL 4, 5, 7 et 8, SBS6, Net5, Veronica, Ziggo Sport et ESPN — ainsi que de nombreuses chaînes françaises comme TF1, France 2, France 3, Canal+, M6, BeIN Sports et RMC Sport. Vous accédez en plus à des milliers de chaînes internationales de plus de 190 pays.",
+      "Notre offre comprend un large choix de chaînes néerlandaises populaires (chaînes publiques, privées, divertissement et sport) ainsi que de nombreuses chaînes françaises (généralistes, publiques, cinéma et sport). Vous accédez en plus à des milliers de chaînes internationales de plus de 190 pays. Le contenu disponible peut varier selon la région.",
   },
   {
-    question: "Puis-je regarder du sport en direct comme la Ligue 1 ou l’Eredivisie ?",
+    question: "Puis-je regarder du sport en direct via l’IPTV ?",
     answer:
-      "Absolument. Vous pouvez suivre le sport en direct via BeIN Sports, RMC Sport, Canal+, ESPN, Ziggo Sport et des chaînes sportives internationales. Ligue 1, Eredivisie, Ligue des Champions, Formule 1, tennis et bien plus sont proposés en HD et 4K, pour ne manquer aucun match.",
+      "Nos forfaits proposent un large choix de chaînes de sport en direct : football, sport automobile, tennis et bien d’autres disciplines, en HD et 4K. L’offre de chaînes disponible dépend de la région et peut évoluer.",
   },
   {
     question: "Quelle est la différence entre l’IPTV et la télévision par câble classique ?",

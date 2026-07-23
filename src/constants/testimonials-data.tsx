@@ -12,7 +12,7 @@ export const testimonials: Testimonial[] = [
   {
     name: "Julien Moreau",
     role: "Utilisateur premium",
-    content: "Vraiment top ! Au début, j’étais sceptique sur l’IPTV, mais ça fonctionne parfaitement. Aucune coupure pendant la Ligue 1, c’était le plus important pour moi. L’installation sur mon Apple TV a pris 5 minutes.",
+    content: "Vraiment top ! Au début, j’étais sceptique sur l’IPTV, mais ça fonctionne parfaitement. Aucune coupure pendant le football en direct, c’était le plus important pour moi. L’installation sur mon Apple TV a pris 5 minutes.",
     time: "il y a 2 jours",
     image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80",
     rating: 5,
@@ -30,7 +30,7 @@ export const testimonials: Testimonial[] = [
   {
     name: "Thomas Girard",
     role: "Passionné de sport",
-    content: "Service excellent. J’avais une question sur le paiement et j’ai eu une réponse presque immédiate via WhatsApp. Je l’utilise depuis un mois et je suis totalement convaincu. J’ai déjà résilié mon Netflix.",
+    content: "Service excellent. J’avais une question sur le paiement et j’ai eu une réponse presque immédiate via WhatsApp. Je l’utilise depuis un mois et je suis totalement convaincu. J’ai déjà résilié mon ancien abonnement TV.",
     time: "il y a 3 semaines",
     image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80",
     rating: 5,

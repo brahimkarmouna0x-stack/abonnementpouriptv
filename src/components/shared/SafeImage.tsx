@@ -39,7 +39,7 @@ export function SafeImage({
 }: SafeImageProps) {
   const [error, setError] = useState(false);
 
-  if (error) {
+  if (error || !src) {
     return fallback ? (
       <>{fallback}</>
     ) : (

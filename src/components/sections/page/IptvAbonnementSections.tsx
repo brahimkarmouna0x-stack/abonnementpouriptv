@@ -30,7 +30,7 @@ const profiles = [
     type: "Sport & Premium",
     subtitle: "Toutes les chaînes · qualité 4K",
     description:
-      "Vous ne voulez manquer aucun match et regardez en 4K Ultra HD. Notre abonnement IPTV inclut toutes les chaînes sport (BeIN Sports, Canal+ Sport, ESPN, Sky Sports) avec la Ligue 1, l’Eredivisie et la Ligue des Champions en direct.",
+      "Vous ne voulez manquer aucun match et regardez en 4K Ultra HD. Notre abonnement IPTV inclut un large choix de chaînes de sport en direct, avec une couverture étendue du football et des grandes compétitions.",
     highlight: "Pour les amateurs de sport et de films",
     color: "text-france-400",
     gradient: "from-france-600/30 to-france-400/15",

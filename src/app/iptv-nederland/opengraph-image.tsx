@@ -8,6 +8,6 @@ export default function Image() {
   return renderOgImage({
     eyebrow: "IPTV Pays-Bas",
     title: "IPTV Pays-Bas",
-    subtitle: "Toutes les chaînes françaises & néerlandaises, la Ligue 1 et le sport en 4K.",
+    subtitle: "Toutes les chaînes françaises & néerlandaises, le football et le sport en 4K.",
   });
 }

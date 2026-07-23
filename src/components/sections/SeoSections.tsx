@@ -142,7 +142,7 @@ const francophoneReasons = [
     icon: Globe2,
     title: "Toutes vos chaînes françaises",
     description:
-      "TF1, France 2, France 3, Canal+, M6, Arte, BeIN Sports, RMC Sport et bien plus — retrouvez la télévision française où que vous soyez aux Pays-Bas.",
+      "Chaînes généralistes, publiques, cinéma et sport françaises et bien plus — retrouvez la télévision française où que vous soyez aux Pays-Bas.",
   },
   {
     icon: MessageCircle,

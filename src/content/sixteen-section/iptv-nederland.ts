@@ -13,7 +13,7 @@ const nederland: SixteenSectionContent = {
   path: "/iptv-nederland",
   meta: {
     title: "IPTV Pays-Bas ✓ Guide Complet des Chaînes & du Sport 2026",
-    description: "IPTV Pays-Bas : toutes les chaînes françaises et néerlandaises, Ligue 1, Eredivisie, Ligue des Champions, Formule 1 et sport en 4K. La meilleure IPTV avec 31.000+ chaînes. Essai gratuit.",
+    description: "IPTV Pays-Bas : toutes les chaînes françaises et néerlandaises, football, sport automobile et sport en direct en 4K. La meilleure IPTV avec 31.000+ chaînes. Essai gratuit.",
     h1: "IPTV Pays-Bas – le guide ultime pour les francophones aux Pays-Bas",
   },
 
@@ -21,7 +21,7 @@ const nederland: SixteenSectionContent = {
   hero: {
     pill: "IPTV Pays-Bas · Offre française & néerlandaise",
     title: "IPTV Pays-Bas : le meilleur de la TV, du sport et des films",
-    subtitle: "Vous cherchez une IPTV avec une offre complète de chaînes françaises et néerlandaises, la Ligue 1, l’Eredivisie et toutes les chaînes sport ? Chez Abonnement Pour IPTV, vous recevez tout en 4K.",
+    subtitle: "Vous cherchez une IPTV avec une offre complète de chaînes françaises et néerlandaises, du football et toutes les chaînes sport ? Chez Abonnement Pour IPTV, vous recevez tout en 4K.",
     bg: "/images/hero-bg.webp",
     ctaPrimary: "Voir l’offre",
     ctaPrimaryHref: "#pakketten",
@@ -45,8 +45,8 @@ const nederland: SixteenSectionContent = {
     title: "Pourquoi les francophones aux Pays-Bas sont déçus de leur TV actuelle",
     subtitle: "Vous vivez aux Pays-Bas et voulez simplement regarder vos chaînes françaises et néerlandaises. Mais votre fournisseur actuel rend cela cher et compliqué.",
     pains: [
-      { title: "IPTV Pays-Bas : chaînes françaises peu disponibles", desc: "Les fournisseurs IPTV étrangers proposent souvent des chaînes françaises absentes ou de mauvaise qualité. TF1, France 2, Canal+ ne sont pas disponibles ou en basse résolution." },
-      { title: "IPTV Pays-Bas : Ligue 1 et Ligue des Champions coûteuses", desc: "Par la voie traditionnelle, vous payez des dizaines d’euros de plus pour des chaînes sport comme BeIN Sports et Canal+ Sport. Un bouquet thématique coûteux en plus de votre abonnement de base." },
+      { title: "IPTV Pays-Bas : chaînes françaises peu disponibles", desc: "Les fournisseurs IPTV étrangers proposent souvent des chaînes françaises absentes ou de mauvaise qualité. Les grandes chaînes généralistes et cinéma ne sont pas disponibles ou en basse résolution." },
+      { title: "IPTV Pays-Bas : football et sport coûteux", desc: "Par la voie traditionnelle, vous payez des dizaines d’euros de plus pour les chaînes de sport. Un bouquet thématique coûteux en plus de votre abonnement de base." },
       { title: "IPTV Pays-Bas : support en français absent", desc: "En cas de problème, vous devez ressortir votre anglais ou attendre un échange d’e-mails pénible. Aucun service d’assistance francophone qui vous comprend rapidement." },
       { title: "IPTV Pays-Bas : pas de chaînes françaises à l’étranger", desc: "Vivant aux Pays-Bas, vous ne pouvez souvent pas recevoir vos chaînes françaises préférées ni les chaînes régionales néerlandaises." },
     ],
@@ -58,8 +58,8 @@ const nederland: SixteenSectionContent = {
     title: "IPTV Pays-Bas chez Abonnement Pour IPTV — toutes vos chaînes au même endroit",
     subtitle: "Spécialement pour les francophones aux Pays-Bas. Recevez toutes les chaînes françaises, néerlandaises et régionales sans complication.",
     points: [
-      { title: "IPTV Pays-Bas : TF1, Canal+, NPO, RTL, BeIN — tout au complet", desc: "Bouquet complet : TF1, France 2/3, Canal+, M6, Arte, BeIN Sports, RMC Sport, ainsi que NPO 1/2/3, RTL 4/5/7/8, SBS6, ESPN, Ziggo Sport et les chaînes régionales néerlandaises." },
-      { title: "IPTV Pays-Bas : Ligue 1 et Ligue des Champions en 4K", desc: "Chaque match de Ligue 1, d’Eredivisie, la Ligue des Champions, l’Europa League, la Formule 1, le MotoGP et la NBA — tout inclus dans votre abonnement. Aucun bouquet sport supplémentaire." },
+      { title: "IPTV Pays-Bas : chaînes FR & NL — tout au complet", desc: "Bouquet complet : chaînes généralistes, publiques, cinéma et sport françaises, ainsi que les chaînes publiques, privées et régionales néerlandaises." },
+      { title: "IPTV Pays-Bas : football et sport en 4K", desc: "Football, sport automobile, sports moto, basket et bien plus — un large choix de chaînes sport inclus dans votre abonnement. Aucun bouquet sport supplémentaire." },
       { title: "IPTV Pays-Bas : un support francophone assuré par de vrais conseillers", desc: "Notre équipe parle français et comprend vos questions. Joignable via WhatsApp avec un délai de réponse de 5 minutes maximum." },
       { title: "IPTV Pays-Bas : vos chaînes partout dans le monde", desc: "En vacances ou en déplacement ? Avec l’IPTV, vous recevez partout dans le monde vos chaînes françaises et néerlandaises. Une simple connexion internet suffit." },
     ],
@@ -71,12 +71,12 @@ const nederland: SixteenSectionContent = {
     title: "IPTV Pays-Bas : des fonctionnalités pensées pour les francophones",
     subtitle: "Notre service est spécialement conçu pour les francophones vivant aux Pays-Bas.",
     features: [
-      { title: "IPTV Pays-Bas : guide des programmes (EPG) complet", desc: "Un guide électronique des programmes avec les horaires, descriptions et genres. Vous voulez savoir ce qui passe sur TF1 ou NPO 3 ? C’est dans le guide." },
+      { title: "IPTV Pays-Bas : guide des programmes (EPG) complet", desc: "Un guide électronique des programmes avec les horaires, descriptions et genres. Vous voulez savoir ce qui passe sur vos chaînes françaises ou néerlandaises ? C’est dans le guide." },
       { title: "IPTV Pays-Bas : catch-up TV", desc: "Un épisode manqué de TPMP ou du JT ? Avec le catch-up, vous revoyez les programmes jusqu’à 7 jours en arrière. Pour les chaînes françaises et néerlandaises." },
       { title: "IPTV Pays-Bas : sous-titres français", desc: "Tout notre contenu VOD et une sélection de chaînes en direct proposent des sous-titres français. Films, séries et documentaires sous-titrés." },
-      { title: "IPTV Pays-Bas : flux sport en 4K", desc: "Ligue 1, Eredivisie, Ligue des Champions, Formule 1 et l’équipe de France en Ultra HD. Spécialement optimisé pour les passionnés de sport." },
+      { title: "IPTV Pays-Bas : flux sport en 4K", desc: "Football, sport automobile, sports moto et grandes compétitions en Ultra HD. Spécialement optimisé pour les passionnés de sport." },
       { title: "IPTV Pays-Bas : chaînes régionales néerlandaises au complet", desc: "Toutes les chaînes régionales : Omroep Brabant, RTV Oost, Omroep Gelderland, RTV Noord, Omrop Fryslân, L1, RTV Rijnmond, Omroep West, NH Nieuws, Omroep Zeeland et plus." },
-      { title: "IPTV Pays-Bas : chaînes thématiques", desc: "Des chaînes thématiques françaises et néerlandaises comme Ciné+, OCS, 24Kitchen, Comedy Central, MTV et plus. Découvrez de nouvelles chaînes préférées." },
+      { title: "IPTV Pays-Bas : chaînes thématiques", desc: "Des chaînes thématiques françaises et néerlandaises : cinéma, cuisine, comédie, musique et bien plus. Découvrez de nouvelles chaînes préférées." },
     ],
   },
 
@@ -88,7 +88,7 @@ const nederland: SixteenSectionContent = {
     reasons: [
       { title: "IPTV Pays-Bas : des serveurs proches pour un flux fluide", desc: "Nos serveurs se trouvent à Amsterdam et en Belgique. La connexion est ultra-rapide, les chaînes démarrent instantanément et les coupures appartiennent au passé. Une prise en charge optimale des fournisseurs internet néerlandais." },
       { title: "IPTV Pays-Bas : tout en français", desc: "Site en français, support en français, guide des programmes en français. Aucune traduction ni complication internationale. Nous parlons votre langue." },
-      { title: "IPTV Pays-Bas : à l’aise avec la culture TV française et néerlandaise", desc: "Nous savons ce qui compte pour les francophones aux Pays-Bas : la Ligue 1, les grands rendez-vous du foot, les émissions françaises et le sport néerlandais — le tout en haute qualité." },
+      { title: "IPTV Pays-Bas : à l’aise avec la culture TV française et néerlandaise", desc: "Nous savons ce qui compte pour les francophones aux Pays-Bas : le football, les grands rendez-vous sportifs, les émissions françaises et le sport néerlandais — le tout en haute qualité." },
     ],
   },
 
@@ -100,7 +100,7 @@ const nederland: SixteenSectionContent = {
     steps: [
       { step: "01", title: "IPTV Pays-Bas : choisissez un forfait", desc: "Sélectionnez le nombre de connexions et la durée souhaitée. Tous les forfaits incluent l’offre complète de chaînes françaises et néerlandaises et tout le sport sans supplément." },
       { step: "02", title: "IPTV Pays-Bas : installez sur votre appareil", desc: "Téléchargez IPTV Smarters Pro, TiviMate ou VLC sur votre TV, téléphone ou tablette. Saisissez votre lien M3U ou vos Xtream Codes et les chaînes apparaissent." },
-      { step: "03", title: "IPTV Pays-Bas : regardez la TV en 4K", desc: "Zappez directement sur TF1, Canal+, NPO 1, RTL 4 ou votre chaîne régionale. Profitez d’une image nette et de flux fluides — où que vous soyez." },
+      { step: "03", title: "IPTV Pays-Bas : regardez la TV en 4K", desc: "Zappez directement sur vos chaînes françaises, néerlandaises ou régionales préférées. Profitez d’une image nette et de flux fluides — où que vous soyez." },
     ],
   },
 
@@ -124,10 +124,10 @@ const nederland: SixteenSectionContent = {
     title: "IPTV Pays-Bas : l’offre complète de chaînes françaises et néerlandaises",
     subtitle: "IPTV Pays-Bas : toutes les chaînes que vous attendez — et bien plus.",
     channelGroups: [
-      { name: "Chaînes françaises", items: ["TF1 HD", "France 2 HD", "France 3 HD", "Canal+ HD", "M6 HD", "Arte HD", "C8 HD"] },
-      { name: "Chaînes néerlandaises", items: ["NPO 1 HD", "NPO 2 HD", "NPO 3 HD", "RTL 4 HD", "RTL 5 HD", "SBS6 HD", "Veronica HD", "Net5 HD"] },
-      { name: "Sport en direct", items: ["BeIN Sports 1-3", "RMC Sport 1-4", "Canal+ Sport", "ESPN 1-4", "Ziggo Sport Select", "FOX Sports", "DAZN", "Eurosport"] },
-      { name: "Régional & thématique", items: ["Omroep Brabant", "RTV Oost", "L1", "NH Nieuws", "Omroep West", "24Kitchen", "MTV", "Comedy Central"] },
+      { name: "Chaînes françaises", items: ["Généralistes HD", "Chaînes publiques HD", "Cinéma HD", "Divertissement HD", "Culture HD", "Chaînes jeunesse HD", "Musique HD"] },
+      { name: "Chaînes néerlandaises", items: ["Chaînes publiques HD", "Chaînes privées HD", "Divertissement HD", "Chaînes famille HD", "Lifestyle HD", "Chaînes régionales HD", "Musique HD"] },
+      { name: "Sport en direct", items: ["Football", "Sport international", "Grands championnats", "Sport automobile", "Sports moto", "Sports de combat", "Tennis", "Basket"] },
+      { name: "Régional & thématique", items: ["Chaînes régionales NL", "Info locale", "Chaînes provinciales", "Actualités régionales", "Cuisine & lifestyle", "Musique", "Comédie"] },
     ],
   },
 
@@ -146,7 +146,7 @@ const nederland: SixteenSectionContent = {
     rows: [
       { feature: "Prix mensuel de base", us: "À partir de 7,99 €/mois", them: "55 € - 80 €/mois" },
       { feature: "Chaînes françaises & NL", us: "200+ en HD/4K", them: "50-60 en HD" },
-      { feature: "Ligue 1 & LDC", us: "Inclus", them: "Bouquet sport +15-30 €" },
+      { feature: "Football & compétitions", us: "Inclus", them: "Bouquet sport +15-30 €" },
       { feature: "Qualité d’image 4K", us: "Standard", them: "HD limité" },
       { feature: "Chaînes régionales", us: "Toutes les 13", them: "TV numérique uniquement" },
       { feature: "Vitesse de changement de chaîne", us: "<1 seconde", them: "1-3 secondes" },
@@ -186,15 +186,15 @@ const nederland: SixteenSectionContent = {
       },
       {
         question: "Quelles chaînes puis-je recevoir avec l’IPTV aux Pays-Bas ?",
-        answer: "Avec Abonnement Pour IPTV, vous recevez toutes les chaînes françaises (TF1, France 2/3, Canal+, M6, Arte, BeIN Sports) et néerlandaises (NPO 1/2/3, RTL 4/5/7/8, SBS6, ESPN, Ziggo Sport), ainsi que les chaînes régionales, en HD et 4K."
+        answer: "Avec Abonnement Pour IPTV, vous recevez un large choix de chaînes françaises (généralistes, publiques, cinéma, sport) et néerlandaises (publiques, privées, sport), ainsi que les chaînes régionales, en HD et 4K."
       },
       {
-        question: "Puis-je regarder la Ligue 1 et la Ligue des Champions avec l’IPTV ?",
-        answer: "Oui, tous les matchs de Ligue 1, d’Eredivisie et la Ligue des Champions sont inclus dans votre abonnement. Vous recevez BeIN Sports, Canal+ Sport, ESPN et Ziggo Sport sans frais supplémentaires. La Formule 1, le MotoGP, la NBA et bien d’autres sports sont aussi disponibles en 4K."
+        question: "Puis-je regarder le football en direct avec l’IPTV ?",
+        answer: "Oui, un large choix de chaînes de sport en direct est inclus dans votre abonnement, avec une couverture étendue du football et des grandes compétitions. Le sport automobile, les sports moto, le basket et bien d’autres disciplines sont aussi disponibles en 4K. L’offre disponible peut varier selon la région."
       },
       {
         question: "L’IPTV est-elle légale aux Pays-Bas ?",
-        answer: "Oui, l’utilisation de l’IPTV est légale aux Pays-Bas. C’est une technologie de diffusion de la télévision via internet. La légalité dépend de la détention des droits appropriés par le fournisseur. Vérifiez toujours la réglementation locale applicable à votre situation."
+        answer: "L’IPTV est une technologie de diffusion de la télévision via internet. La légalité de tout service dépend de la détention des droits de diffusion appropriés. Nous vous recommandons de toujours choisir un service disposant des droits requis et de vérifier la réglementation locale applicable à votre situation."
       },
       {
         question: "Ai-je besoin d’une connexion internet spéciale pour l’IPTV ?",

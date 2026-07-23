@@ -2,7 +2,7 @@ import { CheckCircle2, Globe2, Infinity, Sparkles, Tv, Zap } from "lucide-react"
 
 const accessItems = [
   "Accès à des milliers de chaînes en direct dans le monde entier",
-  "Chaînes françaises, néerlandaises & internationales (TF1, Canal+, NPO, RTL)",
+  "Chaînes françaises, néerlandaises & internationales (généralistes, publiques & privées)",
   "Chaînes sport premium & bibliothèque de films",
   "Sans contrat ni frais cachés",
 ];
