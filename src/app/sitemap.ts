@@ -5,9 +5,14 @@ import { IPTV_GERMAN_PAGES_V2 } from "@/content/iptv-german-pages";
  * Slugs that now live as primary root landing pages and 308-redirect away from
  * /iptv-gids/* — excluded here so the sitemap never lists a redirecting URL.
  */
+// Slugs promoted to root-level pages — must NOT appear as /iptv-gids/[slug] in
+// the sitemap (they redirect to their canonical root URL via next.config.ts).
 const REDIRECTED_VAULT_SLUGS = new Set([
   "iptv-abonnement",
   "iptv-smarters-pro",
+  "iptv-nederland",
+  "iptv-kopen",
+  "iptv-aanbieder",
 ]);
 
 /** Stable date for legal/about pages that rarely change. */

@@ -1666,7 +1666,9 @@ const buildIptvPage = (slug: RawSlug): IPTVPage => {
   const kw = titleCase(keyword);
   const intent = detectIntentV2(slug);
   const profile = INTENT_PROFILE[intent];
-  const path = `${basePath}/${slug}`;
+  // Promoted slugs use their root-level canonical path (no /iptv-gids/ prefix)
+  // so Google never indexes a 308 redirect page as canonical.
+  const path = iptvPath(slug);
   const canonicalUrl = absoluteUrl(path);
   const lang: PageLanguage = "nl";
 

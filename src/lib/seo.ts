@@ -40,7 +40,7 @@ export function canonicalMetadata(
     alternates: {
       canonical: url,
       // Self-referencing hreflang for the single fr-NL locale (Google-recommended).
-      languages: { [language]: url },
+      languages: { [language]: url, "x-default": url },
     },
   };
 }
@@ -113,7 +113,7 @@ export function buildMetadata({
     title,
     description,
     // Canonical + self-referencing fr-NL hreflang on every page.
-    alternates: { canonical: url, languages: { [SITE.hreflang]: url } },
+    alternates: { canonical: url, languages: { [SITE.hreflang]: url, "x-default": url } },
     openGraph: {
       type,
       locale: locale || SITE.locale,

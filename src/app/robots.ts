@@ -16,10 +16,6 @@ export default function robots(): MetadataRoute.Robots {
           "/_next/",
           "/admin/",
           "/private/",
-          // Generated image routes (opengraph / app icon API)
-          "/icon.png",
-          "/apple-icon.png",
-          // Next.js internal not-found page
           "/_not-found",
         ],
       },

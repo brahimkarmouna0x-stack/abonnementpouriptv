@@ -45,7 +45,10 @@ export const metadata: Metadata = {
   // hreflang is emitted per-page via metadata.alternates; here we declare the
   // site's primary content language for crawlers.
   alternates: {
-    languages: { "fr-NL": "https://abonnementpouriptv.nl" },
+    languages: {
+      "fr-NL": "https://abonnementpouriptv.nl",
+      "x-default": "https://abonnementpouriptv.nl",
+    },
   },
   manifest: "/site.webmanifest",
   // `?v=6` busts aggressive browser favicon caching after the icon refresh.
@@ -83,7 +86,7 @@ export const metadata: Metadata = {
       "Streaming 4K stable, plus de 31.000 chaînes et zéro coupure.",
     images: [
       {
-        url: "/images/logo-iptv-streaming.png",
+        url: "https://abonnementpouriptv.nl/images/logo-iptv-streaming.png",
         width: 1505,
         height: 1352,
         alt: "Abonnement Pour IPTV – Abonnement IPTV premium aux Pays-Bas",
@@ -96,7 +99,7 @@ export const metadata: Metadata = {
       "Abonnement IPTV Pays-Bas 31.000+ Chaînes 4K | Abonnement Pour IPTV",
     description:
       "Streaming 4K stable, plus de 31.000 chaînes et zéro coupure.",
-    images: ["/images/logo-iptv-streaming.png"],
+    images: ["https://abonnementpouriptv.nl/images/logo-iptv-streaming.png"],
   },
   robots: {
     index: true,
